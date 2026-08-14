@@ -1,0 +1,10 @@
+{
+  "name": "AUD/USD Compass",
+  "short_name": "FX Compass",
+  "description": "A personal USD/AUD currency-planning tool.",
+  "display": "standalone",
+  "start_url": "/",
+  "background_color": "#07181A",
+  "theme_color": "#07181A",
+  "icons": []
+}
