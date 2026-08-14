@@ -1,0 +1,37 @@
+# Project TODO
+
+- [x] Implement a dark, iPhone-first application shell with bottom tab navigation and accessible thumb-sized controls.
+- [x] Add a live AUD/USD reference-rate service and instant bidirectional USD/AUD converter.
+- [x] Build historical AUD/USD chart views for 1W, 1M, 3M, 1Y, and 2Y with rate-high, rate-low, and RBA-context markers.
+- [x] Build a bear/base/bull twelve-month scenario model with a fixed 0.60–0.80 AUD/USD slider.
+- [x] Add a USD-paycheck sensitivity calculator spanning the three scenario rates.
+- [x] Create persistent transaction lots capturing date, USD sent, fee, and AUD received, with current USD value and unrealised FX gain/loss.
+- [x] Build transparent plain-English decision guidance based on the live rate, saved lots, and scenario bands.
+- [x] Add persistent in-app target-rate alerts with crossing notifications.
+- [x] Write and run Vitest coverage for conversion, lot, scenario, guidance, and alert calculations.
+- [x] Verify desktop and iPhone layouts, then save a completed project checkpoint.
+- [x] Add explicit RBA decision markers to the historical chart and verify they render across the supported time ranges.
+- [x] Verify RBA decision markers render correctly across 1W, 1M, 3M, 1Y, and 2Y chart ranges.
+- [x] Save the completed project checkpoint after all feature and responsive verification is recorded.
+- [x] Add an AUD/USD and USD/AUD selector to the historical chart with correctly transformed rates, labels, and high/low markers.
+- [x] Add authoritative Federal Reserve decision markers alongside RBA markers, with a clear chart legend and event visibility controls.
+- [x] Apply Instrument Serif to the app’s display hierarchy while preserving legible financial data typography.
+- [x] Test the updated chart controls, policy overlays, and responsive layout, then save a new project checkpoint.
+- [x] Create and configure a bespoke iPhone home-screen icon and installable web-app metadata for AUD/USD Compass.
+- [x] Add official ECB and Bank of Japan policy-decision overlays with independent chart toggles and legend states.
+- [x] Validate all four policy overlays across the historical chart’s supported time ranges and responsive layouts.
+- [x] Produce a GitHub-ready project export archive with setup instructions and no environment secrets.
+- [x] Save a final project checkpoint after the overlay and export updates.
+- [x] Show a clear retryable chart error state when the live market-data provider is temporarily unavailable.
+- [x] Re-verify rendered RBA, Fed, ECB, and Bank of Japan markers across 1W, 1M, 3M, 1Y, and 2Y after the external market-data provider becomes available.
+- [x] Verify the rendered SVG marker lines and on/off behaviour for each central-bank overlay across the supported chart ranges.
+- [x] Provide the user with a provider-agnostic external-hosting, configuration, and verification checklist for the exported repository.
+- [x] Provide the user with a Netlify-specific migration, configuration, and deployment checklist for the exported repository.
+- [x] Explain the current live-rate data sources, their update limitations, and the separate options for forward-looking FX scenarios.
+- [x] Replace the first-page Manus-server market query with a client-side public AUD/USD reference-rate path suitable for Netlify Stage 1.
+- [x] Add first-page conversion-basis inputs for USD sent, USD fee, and AUD received, with client-side persistence.
+- [x] Add transparent plain-English action guidance comparing the current rate to the saved conversion basis, including the AUD-to-USD reversal result.
+- [x] Configure a Netlify static build and SPA rewrite without exposing secrets or requiring Manus services.
+- [x] Write and run Vitest coverage for conversion-basis action calculations, then verify the Stage 1 experience on desktop and iPhone layouts.
+- [x] Save a Netlify-ready Stage 1 project checkpoint and create an updated GitHub export archive.
+- [ ] Produce and verify the final clean Stage 1 GitHub archive for the user to upload or replace in their repository.
